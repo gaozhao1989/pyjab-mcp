@@ -8,7 +8,13 @@ under **Unreleased** until it is tagged.
 
 ## Unreleased
 
-Nothing yet.
+### Removed
+
+* **The scheduled market and feedback scan is retired**, at the maintainer's instruction of
+  2026-12-03. The workflow that opened a scan issue every two weeks, and the template that issue was
+  made of, are removed from the repository. The scan was a reminder mechanism rather than a part of
+  the server, so nothing a user installs changes; the scans that did run left their work in the
+  issue tracker.
 
 ## [0.3.2] - 2026-11-17
 
